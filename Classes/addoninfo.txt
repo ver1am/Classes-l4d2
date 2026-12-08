@@ -1,0 +1,8 @@
+"AddonInfo"
+{
+    addonSteamAppID     550
+    addontitle          "Classes (9)"
+    addonversion        1.0
+    addonauthor         "Vovchik"
+    addonDescription    "You can choose nine different classes."
+}
