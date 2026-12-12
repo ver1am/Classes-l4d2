@@ -912,7 +912,7 @@ function InitClasses() {
         OnGameEvent_infected_hurt = Lumberjack_Fireaxefunc
     });
     RegisterClass(ASSASSIN_CLASS_ID, "Assassin", {
-        InitClassAfterChoose          = AssasinConfidenceStart,
+        OnRoundStart                  = AssasinConfidenceStart,
         EndHUDTimer                   = function(p) { AssasinConfidenceStart(p); AssasinConfidencePrint(p); },
         TimerOneSec                   = Assassin_buffs,
         OnGameEvent_infected_death    = AssassinGetsConfidence,

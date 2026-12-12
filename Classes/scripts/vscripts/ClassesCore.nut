@@ -147,7 +147,7 @@ function AssignRandomClass(player)
             classid = chosenClass.id
         };
 
-        InitClassAfterChoose(chosenClass.id);
+        RunClassEvent("OnRoundStart", null, chosenClass.id);
 
         availableClasses.remove(randIdx);
     }
