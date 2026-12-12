@@ -1,8 +1,8 @@
-"Classes"
+"Classes_cfg2"
 {
     "base"          "coop"
     "maxplayers"    "4"
     "DisplayTitle"  "Classes (9)"
-    "Description"   "You can choose nine different classes."
+    "Description"   "You can choose nine different classes. Config2"
     "Author"        "Vovchik"
 }
